@@ -15,3 +15,6 @@ git log --oneline
 
 git add .
 git commit -m "Добавили весь проект"
+
+git branch
+git checkout main
