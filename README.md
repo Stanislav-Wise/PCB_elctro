@@ -12,3 +12,6 @@ git add .gitignore
 
 git log
 git log --oneline
+
+git add .
+git commit -m "Добавили весь проект"
